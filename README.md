@@ -72,3 +72,8 @@ A full-stack application for managing candidates, built with Next.js and NestJS.
 
 - `NEXT_PUBLIC_API_URL`: The URL of the backend API.
 - `NEXT_PUBLIC_JWT_SECRET`: The shared secret for authentication.
+
+### Indexes on DB Schema
+- `Name` and `Email`
+- `Why` : since we are performing search on basis of name and email so we have to implement the indexing on name and email to retrieve the data fast intitially it wont be useful but later some time when there will be multiple no of records it will help in retrieving the data fast. 
+
